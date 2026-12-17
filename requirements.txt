@@ -1,0 +1,12 @@
+# Runtime dependencies
+pypdf>=4.0
+gTTS>=2.5
+pydub>=0.25.1
+# pydub needs this backport on Python 3.13+ (the stdlib 'audioop' module was removed)
+audioop-lts>=0.2.1; python_version >= "3.13"
+
+# Development / testing
+pytest>=7.0
+
+# FFmpeg is NOT a pip package. Install it separately and make sure
+# `ffmpeg` and `ffprobe` are on your PATH (see README.md).
